@@ -1,0 +1,641 @@
+/* StudyStreak 全局主题：暖白背景、靛蓝主色、圆角卡片。 */
+
+QWidget {
+    font-family: "Microsoft YaHei UI";
+}
+
+QMainWindow,
+QWidget#appRoot {
+    background-color: #F4F5FA;
+}
+
+QToolTip {
+    color: #FFFFFF;
+    background-color: #242A3C;
+    border: 1px solid #3B4258;
+    border-radius: 7px;
+    padding: 5px 8px;
+    font-size: 11px;
+}
+
+/* ---------- 顶部工具栏 ---------- */
+
+QFrame#topBar {
+    background-color: #FFFFFF;
+    border: 1px solid #ECEEF6;
+    border-radius: 20px;
+}
+
+QLabel#appTitle {
+    font-family: "Segoe UI";
+    font-size: 22px;
+    font-weight: 700;
+    color: #171C2D;
+}
+
+QLabel#appSubtitle {
+    color: #8B93A7;
+    font-size: 11px;
+}
+
+QPushButton#newHabitButton {
+    background-color: #5B5CE2;
+    color: #FFFFFF;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 0 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton#newHabitButton:hover {
+    background-color: #4D4ED4;
+}
+
+QPushButton#newHabitButton:pressed {
+    background-color: #4243BC;
+}
+
+QPushButton#newHabitButton:focus {
+    border-color: #A8AAFF;
+}
+
+QLineEdit#searchEdit {
+    background-color: #F5F6FB;
+    color: #1C2030;
+    border: 1px solid #E7EAF3;
+    border-radius: 11px;
+    padding: 0 12px;
+    font-size: 12px;
+    selection-background-color: #C7CAFF;
+    selection-color: #171A2A;
+}
+
+QLineEdit#searchEdit:focus {
+    background-color: #FFFFFF;
+    border-color: #A8AAFA;
+}
+
+QLineEdit#searchEdit:hover {
+    border-color: #CFD4E5;
+}
+
+QComboBox#sortCombo {
+    background-color: #F5F6FB;
+    color: #3D455B;
+    border: 1px solid #E7EAF3;
+    border-radius: 11px;
+    padding: 0 10px 0 12px;
+    font-size: 12px;
+}
+
+QComboBox#sortCombo:hover {
+    background-color: #FAFBFE;
+    border-color: #CFD4E5;
+}
+
+QComboBox#sortCombo:focus {
+    background-color: #FFFFFF;
+    border-color: #A8AAFA;
+}
+
+QComboBox#sortCombo::drop-down {
+    border: none;
+    width: 24px;
+    background: transparent;
+}
+
+QComboBox#sortCombo::down-arrow,
+QComboBox#iconCombo::down-arrow {
+    image: url(:/assets/icons/chevron-down.png);
+    width: 12px;
+    height: 8px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    color: #333C54;
+    border: 1px solid #E4E8F1;
+    border-radius: 10px;
+    padding: 4px;
+    outline: 0;
+    selection-background-color: #ECEEFF;
+    selection-color: #20265F;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 30px;
+    padding: 0 8px;
+}
+
+/* ---------- 左右面板 ---------- */
+
+QFrame#sidebarPanel,
+QFrame#detailPanel {
+    background-color: #FFFFFF;
+    border: 1px solid #ECEEF6;
+    border-radius: 22px;
+}
+
+QStackedWidget#sidebarStack,
+QStackedWidget#detailStack {
+    background: transparent;
+    border: none;
+}
+
+QLabel#sidebarTitle {
+    color: #1B2030;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+QLabel#habitCountLabel {
+    background-color: #F1F3F8;
+    color: #7A8398;
+    border-radius: 10px;
+    padding: 3px 9px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+QListView#habitListView {
+    background: transparent;
+    border: none;
+    outline: 0;
+}
+
+QListView#habitListView::item {
+    background: transparent;
+    border: none;
+}
+
+QLabel#listEmptyIcon {
+    font-size: 34px;
+}
+
+QLabel#listEmptyTitle {
+    color: #3A4258;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#listEmptyDesc {
+    color: #8E97AB;
+    font-size: 11px;
+}
+
+/* ---------- 右侧详情：标题、热力图、操作 ---------- */
+
+QLabel#detailNameLabel {
+    color: #181E30;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+QLabel#detailCreatedLabel {
+    color: #8A93A7;
+    font-size: 11px;
+}
+
+QFrame#heatmapCard {
+    background-color: #F8FAFD;
+    border: 1px solid #ECF0F6;
+    border-radius: 16px;
+}
+
+QLabel#heatmapTitle {
+    color: #293046;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QLabel#heatmapRangeLabel {
+    color: #8C95A9;
+    font-size: 11px;
+}
+
+QLabel#completionRateLabel {
+    background-color: #E9F8F1;
+    color: #1D8C66;
+    border-radius: 9px;
+    padding: 3px 8px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+QLabel#legendLabel,
+QLabel#heatmapNoteLabel {
+    color: #8C95A9;
+    font-size: 10px;
+}
+
+QPushButton#checkInButton {
+    background-color: #5B5CE2;
+    color: #FFFFFF;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    padding: 0 18px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QPushButton#checkInButton:hover {
+    background-color: #4D4ED4;
+}
+
+QPushButton#checkInButton:pressed {
+    background-color: #4243BC;
+}
+
+QPushButton#checkInButton:focus {
+    border-color: #A9ABFF;
+}
+
+QPushButton#checkInButton[checkedToday="true"] {
+    background-color: #E7F7EE;
+    color: #147D59;
+    border: 1px solid #B7E5D1;
+}
+
+QPushButton#checkInButton[checkedToday="true"]:hover {
+    background-color: #DCF4E7;
+    border-color: #9DDDC1;
+}
+
+QPushButton#checkInButton[checkedToday="true"]:pressed {
+    background-color: #CEF0DE;
+}
+
+QLabel#editHintLabel {
+    color: #A0A8BA;
+    font-size: 10px;
+}
+
+QPushButton#editButton,
+QPushButton#deleteButton {
+    background-color: #F8F9FC;
+    color: #596277;
+    border: 1px solid #E5E8F0;
+    border-radius: 10px;
+    padding: 0 14px;
+    min-height: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#editButton:hover,
+QPushButton#deleteButton:hover {
+    background-color: #F1F3F9;
+}
+
+QPushButton#editButton:disabled,
+QPushButton#deleteButton:disabled {
+    background-color: #F8F9FC;
+    color: #AAB1C2;
+    border-color: #EFF1F6;
+}
+
+QLabel#detailEmptyIcon {
+    font-size: 46px;
+}
+
+QLabel#detailEmptyTitle {
+    color: #252B3C;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+QLabel#detailEmptyDesc {
+    color: #8C95A9;
+    font-size: 12px;
+}
+
+/* ---------- 底部状态栏 ---------- */
+
+QStatusBar#appStatusBar {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+QStatusBar#appStatusBar::item {
+    border: none;
+}
+
+QWidget#statusContent {
+    background: transparent;
+}
+
+QLabel#statusPathLabel {
+    color: #8A93A7;
+    font-size: 10px;
+}
+
+QLabel#statusSavedLabel {
+    color: #6D778D;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* ---------- 滚动条 ---------- */
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    margin: 2px 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #D5DAE6;
+    min-height: 28px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #BFC6D7;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    height: 0;
+}
+
+/* ---------- 新建习惯对话框 ---------- */
+
+QDialog#habitDialog {
+    background-color: #F9FAFD;
+}
+
+QLabel#dialogEyebrow {
+    font-family: "Segoe UI";
+    color: #8B90E0;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+QLabel#dialogTitle {
+    color: #191F31;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+QLabel#dialogSubtitle {
+    color: #8C95A9;
+    font-size: 12px;
+}
+
+QLabel#fieldLabel {
+    color: #49536B;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLineEdit#habitNameEdit,
+QComboBox#iconCombo {
+    background-color: #FFFFFF;
+    color: #20263A;
+    border: 1px solid #E4E8F1;
+    border-radius: 11px;
+    padding: 0 12px;
+    min-height: 40px;
+    font-size: 13px;
+}
+
+QLineEdit#habitNameEdit:focus,
+QComboBox#iconCombo:focus {
+    border-color: #A6A8FB;
+}
+
+QLineEdit#habitNameEdit:hover,
+QComboBox#iconCombo:hover {
+    border-color: #CBD1E2;
+}
+
+QLineEdit#habitNameEdit[invalid="true"] {
+    background-color: #FFF7F7;
+    border-color: #E05A61;
+}
+
+QComboBox#iconCombo::drop-down {
+    border: none;
+    width: 24px;
+    background: transparent;
+}
+
+QLabel#dialogErrorLabel {
+    color: #D84D55;
+    font-size: 11px;
+}
+
+QPushButton#dialogCancelButton {
+    background-color: #EEF1F7;
+    color: #4D566C;
+    border: none;
+    border-radius: 10px;
+    min-height: 38px;
+    padding: 0 16px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#dialogCancelButton:hover {
+    background-color: #E5E9F2;
+}
+
+QPushButton#dialogCreateButton {
+    background-color: #5B5CE2;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    min-height: 38px;
+    padding: 0 18px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QPushButton#dialogCreateButton:hover {
+    background-color: #4D4ED4;
+}
+
+QPushButton#dialogCreateButton:pressed {
+    background-color: #4243BC;
+}
+
+/* ---------- 确认/警告弹窗 ---------- */
+
+QMessageBox {
+    background-color: #FFFFFF;
+}
+
+QMessageBox QLabel {
+    color: #283046;
+    font-size: 13px;
+}
+
+QMessageBox QPushButton {
+    background-color: #F1F3F8;
+    color: #444D62;
+    border: 1px solid #E2E6EF;
+    border-radius: 9px;
+    padding: 7px 18px;
+    min-width: 72px;
+    min-height: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #E8EBF4;
+}
+
+QMessageBox QPushButton:default {
+    background-color: #5B5CE2;
+    color: #FFFFFF;
+    border-color: #5B5CE2;
+}
+
+QMessageBox QPushButton:default:hover {
+    background-color: #4D4ED4;
+}
+
+/* ---------- 归档入口、删除按钮与归档页面 ---------- */
+
+QPushButton#archivedButton {
+    background-color: #F8F9FC;
+    color: #58627A;
+    border: 1px solid #E8EBF3;
+    border-radius: 10px;
+    padding: 0 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+}
+
+QPushButton#archivedButton:hover {
+    background-color: #F1F3FA;
+    border-color: #D7DCEB;
+    color: #3D4760;
+}
+
+QPushButton#archivedButton:pressed {
+    background-color: #E9ECF6;
+}
+
+/* 删除主按钮使用偏红的警示色，与普通“编辑”区分。 */
+QPushButton#deleteButton {
+    background-color: #FFF8F8;
+    color: #B54B54;
+    border-color: #F0D9DC;
+}
+
+QPushButton#deleteButton:hover {
+    background-color: #FFF0F1;
+    border-color: #E7BCC2;
+}
+
+QDialog#archivedHabitsDialog {
+    background-color: #F9FAFD;
+}
+
+QScrollArea#archiveScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QWidget#archiveRows,
+QWidget#archiveEmptyPage {
+    background: transparent;
+}
+
+QFrame#archiveRow {
+    background-color: #FFFFFF;
+    border: 1px solid #E9ECF4;
+    border-radius: 14px;
+}
+
+QLabel#archiveNameLabel {
+    color: #20263A;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#archiveMetaLabel {
+    color: #8E97AB;
+    font-size: 11px;
+}
+
+QPushButton#archiveRestoreButton {
+    background-color: #EEF0FF;
+    color: #484CCB;
+    border: 1px solid #DCDEFF;
+    border-radius: 10px;
+    padding: 0 14px;
+    min-height: 32px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#archiveRestoreButton:hover {
+    background-color: #E4E7FF;
+    border-color: #C8CBFF;
+}
+
+QPushButton#archiveDeleteButton {
+    background-color: #FFF8F8;
+    color: #B54B54;
+    border: 1px solid #F0D9DC;
+    border-radius: 10px;
+    padding: 0 14px;
+    min-height: 32px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#archiveDeleteButton:hover {
+    background-color: #FFF0F1;
+    border-color: #E7BCC2;
+}
+
+QPushButton#archiveCloseButton {
+    background-color: #EEF1F7;
+    color: #4D566C;
+    border: none;
+    border-radius: 10px;
+    min-height: 36px;
+    padding: 0 18px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#archiveCloseButton:hover {
+    background-color: #E5E9F2;
+}
+
+QLabel#archiveCountLabel {
+    color: #7C869C;
+    font-size: 11px;
+}
+
+QLabel#archiveEmptyIcon {
+    font-size: 44px;
+}
+
+QLabel#archiveEmptyTitle {
+    color: #2A3042;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+QLabel#archiveEmptyDesc {
+    color: #8C95A9;
+    font-size: 12px;
+}

@@ -1,0 +1,43 @@
+# CMake 构建目录 / IDE 生成目录
+/build/
+/build-*/
+/out/
+/dist/
+/dist-*/
+/cmake-build-*/
+
+# 在源码目录误配置时可能产生的 CMake/MSVC 中间文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# 本地 Qt、下载/安装辅助工具和验证临时目录（不属于交付源码）
+/.qt/
+/.tools/
+/.test-tmp/
+/artifacts/
+
+# Visual Studio / JetBrains / VS Code 的本地状态
+/.vs/
+/.idea/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.sln.docstates
+*.code-workspace
+
+# 本地生成的最终发布主程序与分发压缩包（完整可运行目录为 /dist/，已在上方忽略）
+/StudyStreak.exe
+/StudyStreak-win64.zip
+
+# 临时文件、日志和操作系统附带文件
+*.tmp
+*.log
+/debug.log
+Thumbs.db
+Desktop.ini
+.DS_Store
